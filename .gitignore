@@ -1,0 +1,7 @@
+venv/
+.venv/
+env/
+.env/
+*__pycache__*
+currency_data.json
+exported_data.json
